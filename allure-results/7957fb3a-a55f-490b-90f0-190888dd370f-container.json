@@ -1,0 +1,1 @@
+{"uuid":"7957fb3a-a55f-490b-90f0-190888dd370f","name":"Surefire test","children":["607c6b3b-81c7-4cfb-92b6-3a278ab5c012"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1767120741956,"stop":1767120749261}],"afters":[],"start":1767120741922,"stop":1767120757538}

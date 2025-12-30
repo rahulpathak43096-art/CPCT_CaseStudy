@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-31T00:30:38 IST" name="Surefire suite" finished-at="2025-12-31T00:32:13 IST" duration-ms="94466">
+    <groups>
+    </groups>
+    <test started-at="2025-12-31T00:30:38 IST" name="Surefire test" finished-at="2025-12-31T00:32:13 IST" duration-ms="94466">
+      <class name="com.CPCTCaseStudy.CaseStudyTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.CPCTCaseStudy.CaseStudyTest@4a891c97]" started-at="2025-12-31T00:30:38 IST" name="setup" finished-at="2025-12-31T00:30:45 IST" duration-ms="6868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="CaseStudy()[pri:0, instance:com.CPCTCaseStudy.CaseStudyTest@4a891c97]" started-at="2025-12-31T00:30:45 IST" name="CaseStudy" finished-at="2025-12-31T00:32:12 IST" duration-ms="86958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CaseStudy -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.CPCTCaseStudy.CaseStudyTest@4a891c97]" started-at="2025-12-31T00:32:12 IST" name="tearDown" finished-at="2025-12-31T00:32:13 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.CPCTCaseStudy.CaseStudyTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
